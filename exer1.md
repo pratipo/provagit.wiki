@@ -5,4 +5,8 @@ m is simply dummy **text** of the **printing** and _typesetting_ industry. Lorem
 
 [foto](http://www.wlup.com/rockgirl/shannon/)
 
+<h1 style="color:blue;">This is a heading</h1>
+<p style="color:red;">This is a paragraph.</p>
+
+
 [back home](https://github.com/pratipo/provagit/wiki)
